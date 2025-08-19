@@ -1,0 +1,223 @@
+name: "趣踢营销策略工作流"
+id: soccer-marketing-strategy
+description: "为趣踢足球AI项目制定完整营销策略的多代理协作工作流"
+category: marketing
+version: "1.0"
+
+# 工作流概述
+overview: |
+  针对"趣踢"草根足球AI数据平台的综合营销策略工作流。
+  重点关注"虚荣心+存在感"用户需求，设计病毒式传播和用户转化策略。
+  适用于AI+体育+社交类创业项目的营销策略制定。
+
+# 目标成果
+outcomes:
+  - 完整的市场分析和用户画像
+  - 差异化品牌定位和传播策略  
+  - 多平台社交媒体运营方案
+  - 病毒式内容营销策略
+  - 用户增长和转化优化方案
+  - 推广大使计划执行方案
+
+# 工作流阶段
+stages:
+  # 阶段1：战略基础
+  - id: strategic-foundation
+    name: "战略基础分析"
+    description: "市场分析、用户研究、竞品分析，建立营销策略基础"
+    agent: marketing-strategist
+    duration: "2-3天"
+    input_documents: []
+    output_documents:
+      - file: "./趣踢营销策略-第一阶段战略基础分析报告.md"
+        type: "markdown"
+        description: "完整的战略基础分析报告"
+    deliverables:
+      - "市场分析报告"
+      - "目标用户画像"
+      - "竞争对手分析"
+      - "核心价值主张"
+    next_stage: brand-positioning
+    completion_check: "确保生成并保存第一阶段完整报告文档"
+    
+  # 阶段2：品牌定位  
+  - id: brand-positioning
+    name: "品牌定位与传播框架"
+    description: "确定品牌核心价值、故事和传播框架"
+    agent: brand-communication-expert
+    duration: "1-2天"
+    input_documents:
+      - "./趣踢营销策略-第一阶段战略基础分析报告.md"
+    output_documents:
+      - file: "./趣踢营销策略-第二阶段品牌定位报告.md"
+        type: "markdown"
+        description: "品牌定位与传播框架完整报告"
+    deliverables:
+      - "品牌定位文档"
+      - "品牌故事和文化内核"
+      - "品牌传播框架"
+      - "视觉和语言指导原则"
+    next_stage: content-strategy
+    completion_check: "确保品牌定位报告已保存，且与第一阶段分析保持一致"
+    
+  # 阶段3：内容策略
+  - id: content-strategy  
+    name: "病毒式内容营销策略"
+    description: "设计高传播性的'炫耀式'内容策略"
+    agent: content-marketing-expert
+    duration: "2-3天"
+    input_documents:
+      - "./趣踢营销策略-第一阶段战略基础分析报告.md"
+      - "./趣踢营销策略-第二阶段品牌定位报告.md"
+    output_documents:
+      - file: "./趣踢营销策略-第三阶段内容营销报告.md"
+        type: "markdown"
+        description: "病毒式内容营销策略完整报告"
+    deliverables:
+      - "病毒式内容创作框架"
+      - "情绪触发点设计"
+      - "用户原创内容激励机制"
+      - "内容系列化策划方案"
+    next_stage: social-media-planning
+    completion_check: "确保内容策略与品牌定位一致，并生成具体可执行的内容创作指南"
+    
+  # 阶段4：社交媒体规划
+  - id: social-media-planning
+    name: "多平台社交媒体策略"  
+    description: "制定各社交平台的差异化运营策略"
+    agent: social-media-expert
+    duration: "2-3天"
+    input_documents:
+      - "./趣踢营销策略-第一阶段战略基础分析报告.md"
+      - "./趣踢营销策略-第二阶段品牌定位报告.md"
+      - "./趣踢营销策略-第三阶段内容营销报告.md"
+    output_documents:
+      - file: "./趣踢营销策略-第四阶段社交媒体报告.md"
+        type: "markdown"
+        description: "多平台社交媒体策略完整报告"
+    deliverables:
+      - "平台差异化策略"
+      - "内容发布日历"
+      - "社区运营方案"
+      - "KOL合作策略"
+    next_stage: growth-optimization
+    completion_check: "确保社交媒体策略与内容策略和品牌定位完全对齐"
+    
+  # 阶段5：增长优化
+  - id: growth-optimization
+    name: "用户增长与转化优化"
+    description: "设计用户获取、留存和付费转化策略"
+    agent: growth-hacker
+    duration: "2-3天"
+    input_documents:
+      - "./趣踢营销策略-第一阶段战略基础分析报告.md"
+      - "./趣踢营销策略-第二阶段品牌定位报告.md"
+      - "./趣踢营销策略-第三阶段内容营销报告.md"
+      - "./趣踢营销策略-第四阶段社交媒体报告.md"
+    output_documents:
+      - file: "./趣踢营销策略-第五阶段增长优化报告.md"
+        type: "markdown"
+        description: "用户增长与转化优化完整报告"
+    deliverables:
+      - "AARRR增长模型分析"
+      - "用户获取策略"
+      - "推广大使计划"
+      - "病毒式传播机制"
+      - "转化漏斗优化方案"
+    next_stage: integration-planning
+    completion_check: "确保增长策略与前期所有策略形成有机整合"
+    
+  # 阶段6：整合与执行计划
+  - id: integration-planning
+    name: "营销策略整合与执行计划"
+    description: "整合所有营销策略，制定详细执行路线图"
+    agent: marketing-strategist
+    duration: "1-2天"
+    input_documents:
+      - "./趣踢营销策略-第一阶段战略基础分析报告.md"
+      - "./趣踢营销策略-第二阶段品牌定位报告.md"
+      - "./趣踢营销策略-第三阶段内容营销报告.md"
+      - "./趣踢营销策略-第四阶段社交媒体报告.md"
+      - "./趣踢营销策略-第五阶段增长优化报告.md"
+    output_documents:
+      - file: "./趣踢营销策略-完整执行方案.md"
+        type: "markdown"
+        description: "整合所有阶段的完整营销策略执行方案"
+      - file: "./趣踢营销策略-执行时间表.md"
+        type: "markdown"
+        description: "详细的分阶段执行时间表和里程碑"
+    deliverables:
+      - "完整营销策略文档"
+      - "分阶段执行计划"
+      - "预算分配方案"
+      - "关键指标和评估体系"
+    next_stage: complete
+    completion_check: "确保最终方案整合了所有前期工作成果，生成可直接执行的营销策略"
+
+# 关键决策点
+decision_points:
+  - stage: strategic-foundation
+    question: "目标市场是专注核心用户（30万常踢球者）还是扩展到潜在用户（480万高校生）？"
+    options:
+      - "专注核心用户，深度运营"
+      - "双轨策略，分层运营"
+    impact: "影响后续所有策略的用户定位和资源分配"
+    
+  - stage: content-strategy
+    question: "内容策略是主打个人炫耀还是团队荣誉？"
+    options:
+      - "个人成就系统为主"
+      - "团队社交为主"
+      - "个人+团队双重激励"
+    impact: "决定内容创作方向和社交传播机制设计"
+
+# 协作指引
+collaboration:
+  document_flow:
+    - stage_1_to_2:
+        input_files: ["./趣踢营销策略-第一阶段战略基础分析报告.md"]
+        handoff_instruction: "品牌专家需要基于战略分析的用户画像、价值主张和竞品分析来设计品牌定位"
+        
+    - stage_2_to_3:
+        input_files: ["./趣踢营销策略-第一阶段战略基础分析报告.md", "./趣踢营销策略-第二阶段品牌定位报告.md"]
+        handoff_instruction: "内容专家需要确保所有内容创作符合品牌定位和用户特征"
+        
+    - stage_3_to_4:
+        input_files: ["./趣踢营销策略-第一阶段战略基础分析报告.md", "./趣踢营销策略-第二阶段品牌定位报告.md", "./趣踢营销策略-第三阶段内容营销报告.md"]
+        handoff_instruction: "社交媒体专家需要将内容策略适配到具体平台运营方案"
+        
+    - stage_4_to_5:
+        input_files: ["./趣踢营销策略-第一阶段战略基础分析报告.md", "./趣踢营销策略-第二阶段品牌定位报告.md", "./趣踢营销策略-第三阶段内容营销报告.md", "./趣踢营销策略-第四阶段社交媒体报告.md"]
+        handoff_instruction: "增长专家需要基于前期所有策略设计增长和转化机制"
+        
+    - stage_5_to_6:
+        input_files: ["./趣踢营销策略-第一阶段战略基础分析报告.md", "./趣踢营销策略-第二阶段品牌定位报告.md", "./趣踢营销策略-第三阶段内容营销报告.md", "./趣踢营销策略-第四阶段社交媒体报告.md", "./趣踢营销策略-第五阶段增长优化报告.md"]
+        handoff_instruction: "营销策略专家需要整合所有阶段成果，制定完整执行方案"
+
+  file_management:
+    naming_convention: "趣踢营销策略-第X阶段[阶段名称]报告.md"
+    storage_location: "./"
+    backup_required: true
+    version_control: "每个阶段完成后立即保存，不覆盖前期文档"
+
+# 成功标准
+success_metrics:
+  strategic:
+    - "市场定位清晰度评分 ≥ 8/10"
+    - "目标用户画像完整性 ≥ 90%"
+  creative:
+    - "品牌认知度预期提升 ≥ 300%"
+    - "内容传播率预期 ≥ 15%"
+  operational:
+    - "获客成本预期控制在 ≤ 50元/用户"
+    - "用户留存率预期 ≥ 60%（30天）"
+
+# 风险管控
+risk_management:
+  - risk: "目标用户需求假设不成立"
+    mitigation: "第一阶段进行深度用户调研和需求验证"
+    contingency: "准备策略调整和重新定位方案"
+    
+  - risk: "竞品快速模仿和追赶"
+    mitigation: "建立差异化优势和用户粘性护城河"
+    contingency: "准备产品功能和营销策略的快速迭代能力"

@@ -1,0 +1,145 @@
+{
+  "meta": {
+    "week": 1,
+    "target_users": 800,
+    "focus_theme": "地基建设 - LP/ICP/价值主张/外联启动",
+    "generated_at": "2025-08-17T10:00:00Z",
+    "commander": "Marketing Commander"
+  },
+  "current_status": {
+    "cumulative_users": 0,
+    "week_target": 800,
+    "milestone_risk": "medium",
+    "priority_focus": "建立获客基础设施"
+  },
+  "stories": [
+    {
+      "id": "S-001",
+      "title": "完成趣踢ICP精准定义和价值主张",
+      "owner": "Strategy/PMM",
+      "goal": "基于BMad战略分析，输出可执行的ICP文档和LP文案",
+      "deps": ["BMad战略分析@v1.0"],
+      "due": "2025-08-19",
+      "priority": "P0",
+      "estimated_hours": 8,
+      "success_metric": "ICP文档完成且包含渠道策略 && LP文案通过A/B测试准备",
+      "status": "not_started",
+      "progress": "0%"
+    },
+    {
+      "id": "S-002", 
+      "title": "建立1000+体育老师精准外联名单",
+      "owner": "Outreach",
+      "goal": "基于ICP定义，建立验证的目标用户数据库",
+      "deps": ["ICP文档@v1.0"],
+      "due": "2025-08-20",
+      "priority": "P0",
+      "estimated_hours": 12,
+      "success_metric": "名单数量≥1000 && 联系信息验证率≥85%"
+    },
+    {
+      "id": "S-003",
+      "title": "搭建趣踢LP和转化追踪系统", 
+      "owner": "LP&Tracking",
+      "goal": "基于LP文案，搭建高性能LP和完整埋点",
+      "deps": ["LP文案@v1.0"],
+      "due": "2025-08-21",
+      "priority": "P0", 
+      "estimated_hours": 16,
+      "success_metric": "LP可用 && LCP≤2s && 事件追踪正常"
+    },
+    {
+      "id": "S-004",
+      "title": "制作第一周内容素材包",
+      "owner": "Content",
+      "goal": "基于价值主张，制作抖音+小红书+微信内容",
+      "deps": ["价值主张@v1.0", "ICP文档@v1.0"],
+      "due": "2025-08-20",
+      "priority": "P1",
+      "estimated_hours": 10,
+      "success_metric": "内容日历完成 && ≥5条素材ready && 平台适配完成"
+    },
+    {
+      "id": "S-005",
+      "title": "设计社群激活7天流程",
+      "owner": "Community", 
+      "goal": "基于用户特征，设计完整激活路径",
+      "deps": ["ICP文档@v1.0"],
+      "due": "2025-08-22",
+      "priority": "P1",
+      "estimated_hours": 6,
+      "success_metric": "激活流程设计完成 && 模板ready && 目标激活率≥40%"
+    },
+    {
+      "id": "S-006",
+      "title": "识别和联系前10位微影响者",
+      "owner": "Partnerships",
+      "goal": "基于渠道策略，建立达人合作pipeline",
+      "deps": ["ICP文档@v1.0", "素材包@v1.0"],
+      "due": "2025-08-23",
+      "priority": "P2", 
+      "estimated_hours": 8,
+      "success_metric": "达人清单≥10位 && 已联系≥5位 && 合作意向≥2位"
+    },
+    {
+      "id": "S-007",
+      "title": "搭建AARRR数据看板和基础监控",
+      "owner": "Analytics",
+      "goal": "建立完整数据监控和决策支持系统",
+      "deps": ["LP追踪@v1.0"],
+      "due": "2025-08-22",
+      "priority": "P1",
+      "estimated_hours": 12,
+      "success_metric": "看板可用 && 数据实时更新 && 异常告警生效"
+    }
+  ],
+  "dependencies": {
+    "ICP文档@v1.0": ["S-002", "S-004", "S-005", "S-006"],
+    "LP文案@v1.0": ["S-003"],
+    "LP追踪@v1.0": ["S-007"],
+    "素材包@v1.0": ["S-006"]
+  },
+  "agent_workload": {
+    "Strategy/PMM": {"stories_count": 1, "total_hours": 8, "capacity_utilization": "80%"},
+    "Content": {"stories_count": 1, "total_hours": 10, "capacity_utilization": "100%"},
+    "LP&Tracking": {"stories_count": 1, "total_hours": 16, "capacity_utilization": "100%"},
+    "Outreach": {"stories_count": 1, "total_hours": 12, "capacity_utilization": "75%"},
+    "Community": {"stories_count": 1, "total_hours": 6, "capacity_utilization": "60%"},
+    "Partnerships": {"stories_count": 1, "total_hours": 8, "capacity_utilization": "50%"},
+    "Analytics": {"stories_count": 1, "total_hours": 12, "capacity_utilization": "75%"}
+  },
+  "risks": [
+    {
+      "story_id": "S-001",
+      "risk_type": "dependency",
+      "description": "ICP定义质量直接影响后续所有Agent执行效果",
+      "impact": "high",
+      "probability": "medium", 
+      "mitigation": "加强与BMad战略专家协作，多轮验证ICP准确性",
+      "owner": "Strategy/PMM"
+    },
+    {
+      "story_id": "S-003",
+      "risk_type": "technical",
+      "description": "LP性能优化可能需要额外时间",
+      "impact": "medium",
+      "probability": "medium",
+      "mitigation": "预留技术缓冲时间，准备备用方案",
+      "owner": "LP&Tracking"
+    }
+  ],
+  "next_actions": [
+    {
+      "action": "启动S-001，Strategy/PMM开始ICP细化工作",
+      "owner": "Marketing Commander",
+      "due": "2025-08-17",
+      "type": "start"
+    },
+    {
+      "action": "协调BMad战略专家与Strategy/PMM对接",
+      "owner": "Marketing Commander", 
+      "due": "2025-08-17",
+      "type": "dependency"
+    }
+  ]
+}

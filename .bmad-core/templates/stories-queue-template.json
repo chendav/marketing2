@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "week": "{{week_number}}",
+    "target_users": "{{weekly_target}}",
+    "focus_theme": "{{week_theme}}",
+    "generated_at": "{{timestamp}}",
+    "commander": "Marketing Commander"
+  },
+  "stories": [
+    {
+      "id": "S-{{story_number}}",
+      "title": "{{story_title}}",
+      "owner": "{{agent_name}}",
+      "goal": "{{specific_measurable_goal}}",
+      "deps": ["{{dependency_1}}", "{{dependency_2}}"],
+      "due": "{{yyyy-mm-dd}}",
+      "priority": "{{P0|P1|P2}}",
+      "estimated_hours": "{{hours}}",
+      "success_metric": "{{quantifiable_metric}}",
+      "status": "{{not_started|in_progress|completed|blocked}}",
+      "progress": "{{percentage}}%",
+      "notes": "{{additional_context}}"
+    }
+  ],
+  "milestones": [
+    {
+      "week": "{{week_number}}",
+      "target": "{{user_target}}",
+      "current": "{{current_users}}",
+      "completion_rate": "{{percentage}}%",
+      "risk_level": "{{low|medium|high}}",
+      "risk_description": "{{risk_details}}",
+      "action_required": "{{mitigation_action}}"
+    }
+  ],
+  "dependencies": {
+    "{{dependency_name}}": ["{{dependent_story_1}}", "{{dependent_story_2}}"]
+  },
+  "agent_workload": {
+    "Strategy": {
+      "stories_count": "{{count}}",
+      "total_hours": "{{hours}}",
+      "capacity_utilization": "{{percentage}}%"
+    },
+    "Content": {
+      "stories_count": "{{count}}",
+      "total_hours": "{{hours}}",
+      "capacity_utilization": "{{percentage}}%"
+    },
+    "Outreach": {
+      "stories_count": "{{count}}",
+      "total_hours": "{{hours}}",
+      "capacity_utilization": "{{percentage}}%"
+    },
+    "Community": {
+      "stories_count": "{{count}}",
+      "total_hours": "{{hours}}",
+      "capacity_utilization": "{{percentage}}%"
+    },
+    "Partnership": {
+      "stories_count": "{{count}}",
+      "total_hours": "{{hours}}",
+      "capacity_utilization": "{{percentage}}%"
+    },
+    "Ops": {
+      "stories_count": "{{count}}",
+      "total_hours": "{{hours}}",
+      "capacity_utilization": "{{percentage}}%"
+    }
+  },
+  "kpis": {
+    "stories_completion_rate": "{{percentage}}%",
+    "milestone_on_track": "{{boolean}}",
+    "cross_agent_lag_hours": "{{hours}}",
+    "weekly_user_acquisition": "{{number}}",
+    "cpl_average": "${{amount}}",
+    "conversion_rate": "{{percentage}}%"
+  },
+  "risks": [
+    {
+      "story_id": "S-{{number}}",
+      "risk_type": "{{dependency|capacity|external|quality}}",
+      "description": "{{risk_description}}",
+      "impact": "{{low|medium|high}}",
+      "probability": "{{low|medium|high}}",
+      "mitigation": "{{mitigation_strategy}}",
+      "owner": "{{responsible_agent}}"
+    }
+  ],
+  "next_actions": [
+    {
+      "action": "{{specific_action}}",
+      "owner": "{{responsible_agent}}",
+      "due": "{{yyyy-mm-dd}}",
+      "type": "{{start|dependency|escalation|review}}"
+    }
+  ]
+}

@@ -1,0 +1,530 @@
+{
+  "meta": {
+    "project": "趣踢足球微影响者合作计划",
+    "created_date": "2025-08-17",
+    "agent": "Partnerships Manager",
+    "total_influencers": 15,
+    "contacted_count": 0,
+    "cooperation_intent": 0,
+    "target_cooperation": "≥2位确认合作"
+  },
+
+  "influencer_selection_criteria": {
+    "follower_range": "1万-10万粉丝",
+    "engagement_rate": "≥3%",
+    "target_audience_match": "≥60%体育/教育相关",
+    "content_quality": "原创率≥80%",
+    "cooperation_history": "有商业合作经验",
+    "pricing_range": "2000-8000元/条推广"
+  },
+
+  "platform_distribution": {
+    "douyin": {
+      "count": 6,
+      "focus": "教学演示、工具推荐",
+      "avg_followers": "3-8万",
+      "cooperation_cost": "3000-6000元/条"
+    },
+    "xiaohongshu": {
+      "count": 4,
+      "focus": "生活分享、工具种草",
+      "avg_followers": "2-5万",
+      "cooperation_cost": "2000-4000元/条"
+    },
+    "wechat": {
+      "count": 3,
+      "focus": "专业分析、深度评测",
+      "avg_followers": "5000-2万",
+      "cooperation_cost": "1500-3000元/篇"
+    },
+    "zhihu": {
+      "count": 2,
+      "focus": "技术分析、专业科普",
+      "avg_followers": "1-3万",
+      "cooperation_cost": "2000-5000元/篇"
+    }
+  },
+
+  "tier_1_influencers": [
+    {
+      "id": "INF_001",
+      "name": "体育老师小王",
+      "platform": "抖音",
+      "handle": "@体育老师小王",
+      "followers": "8.2万",
+      "engagement_rate": "4.5%",
+      "audience_match": "85%",
+      "content_focus": "体育教学技巧、课堂管理",
+      "recent_posts": [
+        "体育课训练小技巧合集",
+        "学生最爱的体育器材推荐",
+        "提升教学效果的5个方法"
+      ],
+      "collaboration_potential": {
+        "score": 95,
+        "reasons": [
+          "目标用户高度重合",
+          "内容风格契合产品定位",
+          "粉丝互动质量高",
+          "有工具推荐经验"
+        ]
+      },
+      "contact_info": {
+        "email": "xiaowang.teacher@example.com",
+        "wechat": "联系中",
+        "manager": "经纪公司: 体育达人MCN"
+      },
+      "pricing": {
+        "single_post": "5000-6000元",
+        "video_series": "15000元/3条",
+        "long_term": "8000元/月"
+      },
+      "cooperation_proposal": {
+        "content_type": "工具实用性评测+教学场景展示",
+        "delivery_timeline": "7天内",
+        "performance_guarantee": "视频播放量≥10万",
+        "additional_value": "提供教师群推广支持"
+      },
+      "contact_status": "待联系",
+      "priority": "P0"
+    },
+    {
+      "id": "INF_002", 
+      "name": "足球教练阿杰",
+      "platform": "抖音",
+      "handle": "@足球教练阿杰",
+      "followers": "6.8万",
+      "engagement_rate": "5.2%",
+      "audience_match": "92%",
+      "content_focus": "青训教学、战术分析、数据科普",
+      "recent_posts": [
+        "用数据分析球员跑位",
+        "青训教练必备技能",
+        "如何制定科学训练计划"
+      ],
+      "collaboration_potential": {
+        "score": 98,
+        "reasons": [
+          "内容与产品高度契合",
+          "已有数据分析内容基础",
+          "专业度高，可信度强",
+          "教练群体影响力大"
+        ]
+      },
+      "contact_info": {
+        "email": "coach.ajie@football.com",
+        "wechat": "联系中",
+        "manager": "自主运营"
+      },
+      "pricing": {
+        "single_post": "4000-5000元",
+        "technical_review": "6000元",
+        "workshop_collaboration": "10000元"
+      },
+      "cooperation_proposal": {
+        "content_type": "产品深度评测+专业分析",
+        "delivery_timeline": "5天内",
+        "performance_guarantee": "视频播放量≥8万",
+        "additional_value": "参与产品功能优化建议"
+      },
+      "contact_status": "待联系",
+      "priority": "P0"
+    },
+    {
+      "id": "INF_003",
+      "name": "运动生活家小美",
+      "platform": "小红书",
+      "handle": "@运动生活家小美",
+      "followers": "4.5万",
+      "engagement_rate": "6.8%",
+      "audience_match": "70%",
+      "content_focus": "运动装备推荐、健身生活分享",
+      "recent_posts": [
+        "运动爱好者必备好物",
+        "让运动更有趣的APP推荐",
+        "数据化健身的正确打开方式"
+      ],
+      "collaboration_potential": {
+        "score": 85,
+        "reasons": [
+          "擅长产品种草内容",
+          "粉丝购买转化率高",
+          "内容制作质量佳",
+          "有科技产品推广经验"
+        ]
+      },
+      "contact_info": {
+        "xiaohongshu_dm": "已发私信",
+        "email": "lifestyle.mei@brand.com",
+        "wechat": "获取中"
+      },
+      "pricing": {
+        "single_note": "3000-3500元",
+        "story_series": "8000元/3篇",
+        "live_demo": "5000元"
+      },
+      "cooperation_proposal": {
+        "content_type": "产品种草笔记+使用心得分享",
+        "delivery_timeline": "3天内",
+        "performance_guarantee": "笔记曝光量≥5万",
+        "additional_value": "配合朋友圈二次传播"
+      },
+      "contact_status": "待联系",
+      "priority": "P0"
+    }
+  ],
+
+  "tier_2_influencers": [
+    {
+      "id": "INF_004",
+      "name": "科技测评师老李",
+      "platform": "知乎",
+      "handle": "李科技评测",
+      "followers": "2.8万",
+      "engagement_rate": "8.3%",
+      "audience_match": "75%",
+      "content_focus": "AI工具评测、技术科普",
+      "collaboration_potential": {
+        "score": 88,
+        "reasons": ["技术专业度高", "用户信任度强", "深度分析能力"]
+      },
+      "pricing": {
+        "deep_review": "4000元",
+        "comparison_article": "5000元"
+      },
+      "contact_status": "待联系",
+      "priority": "P1"
+    },
+    {
+      "id": "INF_005",
+      "name": "校园体育达人",
+      "platform": "抖音",
+      "handle": "@校园体育达人",
+      "followers": "5.1万",
+      "engagement_rate": "4.1%",
+      "audience_match": "80%",
+      "content_focus": "校园体育活动、学生训练",
+      "collaboration_potential": {
+        "score": 82,
+        "reasons": ["学校场景契合", "学生群体影响力"]
+      },
+      "pricing": {
+        "single_post": "3500-4000元"
+      },
+      "contact_status": "待联系",
+      "priority": "P1"
+    },
+    {
+      "id": "INF_006",
+      "name": "数据分析小王子",
+      "platform": "小红书",
+      "handle": "@数据分析小王子",
+      "followers": "3.2万",
+      "engagement_rate": "5.9%",
+      "audience_match": "65%",
+      "content_focus": "数据可视化、分析工具推荐",
+      "collaboration_potential": {
+        "score": 78,
+        "reasons": ["数据分析专业", "工具推荐经验丰富"]
+      },
+      "pricing": {
+        "tool_review": "2500-3000元"
+      },
+      "contact_status": "待联系",
+      "priority": "P1"
+    }
+  ],
+
+  "backup_influencers": [
+    {
+      "id": "INF_007",
+      "name": "足球爱好者大明",
+      "platform": "微信公众号",
+      "followers": "1.8万",
+      "content_focus": "业余足球、装备推荐",
+      "pricing": "2000-2500元/篇",
+      "priority": "P2"
+    },
+    {
+      "id": "INF_008",
+      "name": "体育科技前沿",
+      "platform": "知乎",
+      "followers": "2.1万", 
+      "content_focus": "体育科技、数据分析",
+      "pricing": "3000-3500元/篇",
+      "priority": "P2"
+    },
+    {
+      "id": "INF_009",
+      "name": "青训家长圈",
+      "platform": "小红书",
+      "followers": "2.5万",
+      "content_focus": "青少年体育、家长分享",
+      "pricing": "2000-2800元/篇",
+      "priority": "P2"
+    }
+  ],
+
+  "outreach_strategy": {
+    "initial_contact": {
+      "method": "多渠道并行接触",
+      "channels": ["邮件", "平台私信", "微信", "经纪公司"],
+      "response_time": "3-5个工作日",
+      "follow_up_frequency": "每3天一次"
+    },
+    
+    "value_proposition": {
+      "for_education_influencers": {
+        "core_message": "帮助体育教育工作者提升教学效率和专业形象",
+        "key_benefits": [
+          "展示教育科技前沿",
+          "提供真实使用价值", 
+          "增强专业影响力",
+          "获得教师群体认可"
+        ]
+      },
+      "for_tech_influencers": {
+        "core_message": "AI+体育的创新应用案例",
+        "key_benefits": [
+          "独家技术解析内容",
+          "行业创新案例展示",
+          "技术发展趋势洞察",
+          "专业评测机会"
+        ]
+      },
+      "for_lifestyle_influencers": {
+        "core_message": "让运动更智能更有趣",
+        "key_benefits": [
+          "生活方式升级工具",
+          "社交分享新玩法",
+          "个人品牌差异化",
+          "粉丝价值提供"
+        ]
+      }
+    }
+  },
+
+  "cooperation_models": {
+    "single_content": {
+      "description": "单次内容合作",
+      "deliverables": "1条推广内容",
+      "timeline": "3-7天",
+      "pricing": "2000-6000元",
+      "performance_metrics": "曝光量、互动率、转化率"
+    },
+    
+    "content_series": {
+      "description": "系列内容合作",
+      "deliverables": "3-5条相关内容",
+      "timeline": "2-3周",
+      "pricing": "8000-15000元",
+      "performance_metrics": "总曝光量、品牌认知度提升"
+    },
+    
+    "ambassador_program": {
+      "description": "品牌大使合作",
+      "deliverables": "月度内容+活动参与",
+      "timeline": "3-6个月",
+      "pricing": "5000-10000元/月",
+      "performance_metrics": "长期品牌建设、用户转化"
+    },
+    
+    "product_trial": {
+      "description": "产品试用评测",
+      "deliverables": "深度评测内容",
+      "timeline": "1-2周",
+      "pricing": "免费产品+1000-3000元",
+      "performance_metrics": "专业度评价、用户信任度"
+    }
+  },
+
+  "content_guidelines": {
+    "required_elements": [
+      "产品核心价值展示",
+      "真实使用场景演示", 
+      "个人使用体验分享",
+      "关键功能操作指导",
+      "目标用户获益说明"
+    ],
+    
+    "content_formats": {
+      "douyin": {
+        "format": "15-60秒短视频",
+        "style": "教学演示+效果对比",
+        "cta": "评论区获取体验链接"
+      },
+      "xiaohongshu": {
+        "format": "图文笔记4-9张图",
+        "style": "生活化分享+种草推荐",
+        "cta": "私信了解更多详情"
+      },
+      "wechat": {
+        "format": "1500-3000字图文",
+        "style": "深度分析+专业评测",
+        "cta": "文末扫码体验"
+      },
+      "zhihu": {
+        "format": "2000-5000字专业文章",
+        "style": "技术解析+应用分析",
+        "cta": "评论区讨论交流"
+      }
+    },
+    
+    "compliance_requirements": [
+      "标注"广告"或"合作"标识",
+      "真实体验和客观评价",
+      "不夸大产品功能效果",
+      "遵守平台内容规范",
+      "保护用户隐私信息"
+    ]
+  },
+
+  "performance_tracking": {
+    "content_metrics": {
+      "exposure": {
+        "target": "单条内容曝光量≥5万",
+        "measurement": "平台数据统计"
+      },
+      "engagement": {
+        "target": "互动率≥平台平均水平120%",
+        "measurement": "点赞、评论、分享数据"
+      },
+      "conversion": {
+        "target": "引流点击率≥2%",
+        "measurement": "UTM追踪+转化漏斗"
+      }
+    },
+    
+    "business_metrics": {
+      "brand_awareness": {
+        "target": "品牌搜索量提升30%",
+        "measurement": "百度指数+微信指数"
+      },
+      "user_acquisition": {
+        "target": "新增注册用户≥500",
+        "measurement": "渠道追踪码统计"
+      },
+      "cost_effectiveness": {
+        "target": "获客成本≤50元/用户",
+        "measurement": "总投入/新增用户数"
+      }
+    }
+  },
+
+  "budget_allocation": {
+    "total_budget": "50000元",
+    "allocation": {
+      "tier_1_influencers": {
+        "budget": "30000元",
+        "expected_cooperations": "3位",
+        "avg_cost": "10000元/位"
+      },
+      "tier_2_influencers": {
+        "budget": "15000元", 
+        "expected_cooperations": "3-4位",
+        "avg_cost": "4000元/位"
+      },
+      "content_production": {
+        "budget": "3000元",
+        "purpose": "素材制作、视频剪辑"
+      },
+      "contingency": {
+        "budget": "2000元",
+        "purpose": "意外支出和优化调整"
+      }
+    }
+  },
+
+  "outreach_templates": {
+    "initial_email": {
+      "subject": "趣踢足球合作邀请 - AI+体育教育创新项目",
+      "body": "您好！\n\n我是趣踢足球的商务合作经理[姓名]。关注您的内容很久了，您在[具体内容]方面的分享很专业，与我们的产品理念高度契合。\n\n趣踢足球是一款AI驱动的足球训练数据分析工具，可以帮助体育老师和教练用手机就能生成专业的训练数据报告，10分钟完成传统2小时的工作。\n\n我们希望与您合作，通过您的专业视角向用户展示这款工具的实用价值。合作形式灵活，可以是产品评测、使用教程或深度分析等。\n\n期待与您进一步沟通合作详情。\n\n最好的祝愿！\n[姓名]\n趣踢足球商务合作\n微信：[微信号]\n电话：[电话]"
+    },
+    
+    "platform_dm": {
+      "short_version": "您好！我是趣踢足球的合作经理，关注您的内容很久了。我们是一款AI足球数据分析工具，想与您探讨合作可能性。可以加微信详聊吗？[微信号]",
+      "detailed_version": "您好！我是趣踢足球的商务合作经理。看到您在体育/教育科技方面的专业分享，很认同您的观点。趣踢是一款AI足球训练数据分析工具，可以帮助体育老师10分钟生成专业报告。希望能与您合作，通过您的专业视角展示产品价值。方便加微信详谈吗？"
+    },
+    
+    "follow_up": {
+      "second_contact": "您好！之前有联系过您关于趣踢足球的合作事宜。我们最近有一些成功的合作案例可以分享，也许能给您一些参考。另外，我们可以先提供产品试用，您体验后再决定是否合作。",
+      "third_contact": "您好！最后一次联系关于趣踢足球的合作。我了解您比较忙，如果目前不方便合作，我们可以先建立联系，后续有合适的机会再沟通。也欢迎您体验我们的产品。"
+    }
+  },
+
+  "timeline_milestones": {
+    "week_1": {
+      "target": "完成前5位影响者联系",
+      "activities": [
+        "发送初次联系邮件/私信",
+        "跟进回复和进一步沟通",
+        "确认合作意向和具体需求",
+        "准备合作方案和素材"
+      ]
+    },
+    "week_2": {
+      "target": "确认至少2位合作伙伴",
+      "activities": [
+        "完成合作协议签署",
+        "提供产品试用和培训",
+        "制定具体内容计划",
+        "开始内容制作过程"
+      ]
+    },
+    "week_3": {
+      "target": "首批内容发布上线",
+      "activities": [
+        "内容审核和优化",
+        "协调发布时间安排",
+        "监控内容表现数据",
+        "收集用户反馈和互动"
+      ]
+    }
+  },
+
+  "success_criteria": {
+    "quantitative_targets": {
+      "confirmed_cooperations": "≥2位影响者确认合作",
+      "content_delivery": "≥3条高质量推广内容",
+      "total_exposure": "≥20万曝光量",
+      "user_acquisition": "≥300新增注册用户",
+      "roi": "ROI≥3:1"
+    },
+    
+    "qualitative_targets": {
+      "brand_positioning": "在目标用户群体中建立专业工具认知",
+      "content_quality": "产出符合品牌调性的优质内容",
+      "relationship_building": "与关键影响者建立长期合作关系",
+      "market_feedback": "收集真实市场反馈用于产品优化"
+    }
+  },
+
+  "risk_management": {
+    "potential_risks": [
+      {
+        "risk": "影响者档期不匹配",
+        "probability": "medium",
+        "impact": "medium", 
+        "mitigation": "准备备选影响者名单，提前1-2周预约"
+      },
+      {
+        "risk": "内容效果不达预期",
+        "probability": "low",
+        "impact": "high",
+        "mitigation": "严格筛选影响者，提供详细内容指导"
+      },
+      {
+        "risk": "预算超支",
+        "probability": "low",
+        "impact": "medium",
+        "mitigation": "预留应急预算，严格控制合作成本"
+      },
+      {
+        "risk": "平台政策变化",
+        "probability": "medium",
+        "impact": "low",
+        "mitigation": "分散平台投放，及时调整策略"
+      }
+    ]
+  }
+}

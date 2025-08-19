@@ -1,0 +1,33 @@
+{
+  "project_name": "趣踢足球_8+1Agent测试",
+  "creation_date": "2025-08-17",
+  "project_type": "8+1_agent_marketing_execution",
+  "target": "6周内获取5000种子用户",
+  "current_week": 1,
+  "agent_coordination": {
+    "commander_status": "initializing",
+    "strategy_status": "pending",
+    "execution_agents_status": "pending"
+  },
+  "bmad_integration": {
+    "use_existing_analysis": true,
+    "base_project": "趣踢足球_重制版",
+    "strategic_foundation": "./BMad_Projects/趣踢足球_重制版/marketing_strategy/"
+  },
+  "deliverables_tracking": {
+    "stories_queue": null,
+    "icp_document": null,
+    "value_proposition": null,
+    "lp_implementation": null,
+    "content_calendar": null,
+    "outreach_database": null,
+    "community_activation": null,
+    "partnership_deals": null,
+    "analytics_dashboard": null
+  },
+  "milestones": {
+    "week_2_target": 800,
+    "week_4_target": 2500,
+    "week_6_target": 5000
+  }
+}

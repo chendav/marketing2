@@ -1,0 +1,44 @@
+{
+  "project_name": "趣踢足球",
+  "creation_date": "2025-08-13",
+  "bmad_integration": true,
+  "workflow_status": {
+    "marketing_completed": true,
+    "video_production_status": "ready_to_start"
+  },
+  
+  "marketing_sources": {
+    "stage1_analysis": "./趣踢营销策略-第一阶段战略基础分析报告.md",
+    "stage2_branding": "./趣踢营销策略-第二阶段品牌定位报告.md",
+    "stage3_content": "./趣踢营销策略-第三阶段病毒式内容营销报告.md",
+    "stage4_social": "./趣踢营销策略-第四阶段社交媒体运营报告.md",
+    "stage5_growth": "./趣踢营销策略-第五阶段增长黑客报告.md",
+    "stage6_execution": "./趣踢营销策略-第六阶段整合执行计划.md"
+  },
+  
+  "expected_deliverables": {
+    "CFD": "./趣踢足球/creative-brainstormer/CFD_趣踢足球_20250813.md",
+    "SPP": "./趣踢足球/script-writer/SPP_趣踢足球_20250813.md",
+    "CB": "./趣踢足球/script-to-shot-converter/CB_趣踢足球_20250813.md",
+    "LDD": "./趣踢足球/lighting-scene-analyzer/LDD_趣踢足球_20250813.md",
+    "VEO3": "./趣踢足球/veo3-director-agent/VEO3_趣踢足球_20250813.json",
+    "shot_index": "./趣踢足球/veo3-director-agent/shot_index.json"
+  },
+  
+  "extracted_marketing_elements": {
+    "brand_core": "场上数据，场下炫耀",
+    "target_audience": "25-35岁业余足球爱好者",
+    "viral_mechanism": "炫耀心理驱动的数据分享",
+    "platform_requirements": "抖音15s + 小红书60s + 朋友圈9宫格",
+    "budget_constraints": "10万元年度预算",
+    "timeline_requirements": "第2个月完成视频制作"
+  },
+  
+  "file_status": {
+    "CFD_completed": false,
+    "SPP_completed": false,
+    "CB_completed": false,
+    "LDD_completed": false,
+    "VEO3_completed": false
+  }
+}

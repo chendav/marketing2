@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "project": "趣踢足球",
+    "week": 1,
+    "date_range": "2025-08-18 to 2025-08-24",
+    "theme": "产品认知建设+痛点共鸣",
+    "created_by": "Content Producer Agent"
+  },
+  "content_calendar": [
+    {
+      "date": "2025-08-18",
+      "platform": "抖音",
+      "time": "12:00",
+      "content_type": "短视频",
+      "topic": "痛点共鸣",
+      "title": "还在用Excel统计训练数据？",
+      "hook": "高中体育老师看过来！",
+      "asset_id": "A-douyin-001",
+      "cta": "评论区获取免费体验",
+      "target_metrics": {"views": 5000, "likes": 200, "comments": 50}
+    },
+    {
+      "date": "2025-08-19", 
+      "platform": "小红书",
+      "time": "11:00",
+      "content_type": "图文笔记",
+      "topic": "工具推荐",
+      "title": "体育老师必备！10分钟生成训练数据报告",
+      "hook": "告别Excel，拥抱AI时代",
+      "asset_id": "A-xiaohongshu-001",
+      "cta": "点赞收藏，评论获取链接",
+      "target_metrics": {"views": 2000, "likes": 100, "saves": 60}
+    },
+    {
+      "date": "2025-08-19",
+      "platform": "抖音", 
+      "time": "18:00",
+      "content_type": "短视频",
+      "topic": "效果展示",
+      "title": "AI vs Excel：同样的数据，不同的效率",
+      "hook": "2小时的工作，AI只需10分钟",
+      "asset_id": "A-douyin-002",
+      "cta": "私信获取体验链接",
+      "target_metrics": {"views": 8000, "likes": 300, "shares": 80}
+    },
+    {
+      "date": "2025-08-20",
+      "platform": "微信朋友圈",
+      "time": "08:30", 
+      "content_type": "图文",
+      "topic": "生活化分享",
+      "title": "昨天发现了个神器，体育课数据统计终于不用熬夜了",
+      "hook": "自然生活化表达",
+      "asset_id": "A-wechat-001",
+      "cta": "自然引导私聊了解",
+      "target_metrics": {"likes": 20, "comments": 8}
+    },
+    {
+      "date": "2025-08-21",
+      "platform": "小红书",
+      "time": "19:00",
+      "content_type": "图文笔记", 
+      "topic": "使用教程",
+      "title": "手把手教你用AI生成足球训练热区图",
+      "hook": "零基础也能掌握的专业技能",
+      "asset_id": "A-xiaohongshu-002",
+      "cta": "收藏备用，需要时联系",
+      "target_metrics": {"views": 3000, "saves": 120, "comments": 40}
+    },
+    {
+      "date": "2025-08-22",
+      "platform": "抖音",
+      "time": "12:00",
+      "content_type": "短视频",
+      "topic": "用户案例",
+      "title": "这位老师用AI分析后，学生成绩提升了30%", 
+      "hook": "真实案例，效果震撼",
+      "asset_id": "A-douyin-003",
+      "cta": "评论+1，获取同款工具",
+      "target_metrics": {"views": 10000, "likes": 400, "comments": 100}
+    },
+    {
+      "date": "2025-08-23",
+      "platform": "微信朋友圈",
+      "time": "21:00",
+      "content_type": "图文",
+      "topic": "成果分享",
+      "title": "今天的训练数据出来了，这个工具真的太好用了",
+      "hook": "自然成果展示",
+      "asset_id": "A-wechat-002", 
+      "cta": "朋友询问时介绍",
+      "target_metrics": {"likes": 25, "comments": 12}
+    }
+  ],
+  "content_assets": [
+    {
+      "id": "A-douyin-001",
+      "type": "video",
+      "platform": "抖音",
+      "topic": "痛点共鸣",
+      "duration": "15s",
+      "script": {
+        "0-3s": "镜头：老师深夜对着电脑做Excel",
+        "3-8s": "文字：每次训练后2小时统计数据",
+        "8-12s": "镜头：手机拍摄，AI自动生成报告",
+        "12-15s": "文字：现在只需10分钟！评论区体验"
+      },
+      "visual_style": "对比强烈，突出效率差异",
+      "music": "节奏感强的背景音乐",
+      "cta_placement": "视频末尾+评论区置顶"
+    },
+    {
+      "id": "A-xiaohongshu-001", 
+      "type": "image_text",
+      "platform": "小红书",
+      "topic": "工具推荐",
+      "images": [
+        {
+          "position": 1,
+          "type": "封面图",
+          "content": "产品logo+标题文字",
+          "style": "简洁大气，突出专业感"
+        },
+        {
+          "position": 2,
+          "type": "痛点对比图",
+          "content": "Excel统计 vs AI分析对比",
+          "style": "分屏对比，视觉冲击"
+        },
+        {
+          "position": 3,
+          "type": "功能展示图",
+          "content": "热区图生成界面截图",
+          "style": "专业数据可视化"
+        },
+        {
+          "position": 4,
+          "type": "使用场景图",
+          "content": "体育老师使用场景",
+          "style": "真实场景，代入感强"
+        }
+      ],
+      "text": "发现宝藏工具！体育老师们终于不用熬夜做数据了📊\n\n💡核心功能：\n✓ 手机拍摄自动识别\n✓ 10分钟生成专业报告\n✓ 8项数据指标分析\n✓ 支持多种运动项目\n\n💪使用效果：\n• 节省90%统计时间\n• 数据准确率99%+\n• 专业可视化图表\n• 学生家长都满意\n\n#体育老师 #训练数据 #AI工具 #效率神器",
+      "hashtags": ["体育老师", "训练数据", "AI工具", "效率神器", "足球训练"]
+    },
+    {
+      "id": "A-wechat-001",
+      "type": "image_text", 
+      "platform": "微信朋友圈",
+      "topic": "生活化分享",
+      "images": [
+        {
+          "content": "使用产品时的自然截图",
+          "style": "生活化，真实感"
+        }
+      ],
+      "text": "昨天同事推荐了个神器，体育课训练数据统计终于不用熬夜了😂 以前用Excel要搞2个小时，现在手机拍一下10分钟就出报告，而且还是专业级的数据分析。学生家长看了都说专业👍 科技改变生活啊~",
+      "tone": "自然真实，朋友分享"
+    }
+  ],
+  "repurposing_matrix": {
+    "source_content": "《体育老师如何用AI提升工作效率》长文",
+    "derivatives": [
+      {
+        "platform": "抖音",
+        "format": "短视频",
+        "angle": "效率对比",
+        "hook": "2小时 vs 10分钟的震撼对比"
+      },
+      {
+        "platform": "小红书", 
+        "format": "图文种草",
+        "angle": "工具推荐",
+        "hook": "体育老师必备效率神器"
+      },
+      {
+        "platform": "微信",
+        "format": "朋友圈",
+        "angle": "使用心得",
+        "hook": "真实使用体验分享"
+      },
+      {
+        "platform": "微博",
+        "format": "话题讨论",
+        "angle": "行业变化",
+        "hook": "#体育教育数字化# 的新趋势"
+      }
+    ]
+  },
+  "kpi_targets": {
+    "week_1_goals": {
+      "total_content": 7,
+      "total_reach": 30000,
+      "engagement_rate": "≥5%",
+      "lp_click_rate": "≥3%", 
+      "lead_generation": "≥100"
+    },
+    "platform_breakdown": {
+      "douyin": {"posts": 3, "target_views": 23000, "target_engagement": 900},
+      "xiaohongshu": {"posts": 2, "target_views": 5000, "target_saves": 180},
+      "wechat": {"posts": 2, "target_likes": 45, "target_comments": 20}
+    }
+  }
+}

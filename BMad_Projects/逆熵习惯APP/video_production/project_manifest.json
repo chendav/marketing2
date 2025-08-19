@@ -1,0 +1,50 @@
+{
+  "project_name": "逆熵习惯APP_视频制作",
+  "created_date": "2025-01-18",
+  "workflow_id": "entropy_habit_video_20250118",
+  "project_structure": {
+    "root_path": "./BMad_Projects/逆熵习惯APP/video_production/",
+    "agent_folders": {
+      "creative-brainstormer": "./BMad_Projects/逆熵习惯APP/video_production/creative-brainstormer/",
+      "script-writer": "./BMad_Projects/逆熵习惯APP/video_production/script-writer/",
+      "script-to-shot-converter": "./BMad_Projects/逆熵习惯APP/video_production/script-to-shot-converter/",
+      "lighting-scene-analyzer": "./BMad_Projects/逆熵习惯APP/video_production/lighting-scene-analyzer/",
+      "veo3-director-agent": "./BMad_Projects/逆熵习惯APP/video_production/veo3-director-agent/"
+    }
+  },
+  "expected_deliverables": {
+    "CFD": "./BMad_Projects/逆熵习惯APP/video_production/creative-brainstormer/CFD_逆熵习惯APP_20250118.md",
+    "SPP": "./BMad_Projects/逆熵习惯APP/video_production/script-writer/SPP_逆熵习惯APP_20250118.md",
+    "CB": "./BMad_Projects/逆熵习惯APP/video_production/script-to-shot-converter/CB_逆熵习惯APP_20250118.md",
+    "LDD": "./BMad_Projects/逆熵习惯APP/video_production/lighting-scene-analyzer/LDD_逆熵习惯APP_20250118.md",
+    "VEO3": "./BMad_Projects/逆熵习惯APP/video_production/veo3-director-agent/VEO3_逆熵习惯APP_20250118.json"
+  },
+  "marketing_strategy_inputs": {
+    "strategy_extraction": "./BMad_Projects/逆熵习惯APP/video_production_strategy_extraction.md",
+    "brand_positioning": "./BMad_Projects/逆熵习惯APP/marketing_strategy/stage2_brand_positioning/brand_positioning_逆熵习惯APP_20250118.md",
+    "viral_content": "./BMad_Projects/逆熵习惯APP/marketing_strategy/stage3_viral_content/viral_content_逆熵习惯APP_20250118.md",
+    "social_media": "./BMad_Projects/逆熵习惯APP/marketing_strategy/stage4_social_media/social_media_逆熵习惯APP_20250118.md",
+    "growth_hacking": "./BMad_Projects/逆熵习惯APP/marketing_strategy/stage5_growth_hacking/growth_hacking_逆熵习惯APP_20250118.md"
+  },
+  "video_production_goals": {
+    "primary_objective": "为逆熵习惯APP创建科学严谨且富有感染力的营销视频",
+    "target_audience": "科学哲学爱好者和理性思考者",
+    "key_messages": [
+      "生命是宇宙中的逆熵过程",
+      "科学方法可以指导更好的生活",
+      "理性思考者的专属习惯管理工具"
+    ],
+    "expected_outcomes": [
+      "提升品牌在目标用户群体中的认知度",
+      "强化科学哲学定位的差异化优势",
+      "促进APP下载和用户注册转化"
+    ]
+  },
+  "technical_requirements": {
+    "video_duration": "2-5分钟",
+    "resolution": "1080P及以上",
+    "aspect_ratio": ["16:9", "9:16"],
+    "target_platforms": ["知乎", "B站", "微信视频号", "抖音"],
+    "quality_standards": "专业级制作质量"
+  }
+}
